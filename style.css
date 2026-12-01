@@ -13,7 +13,12 @@
     z-index: 999999;
 
 }
-
+.header-icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
 header {
     width: max-content;
     display: flex;
@@ -30,13 +35,15 @@ header {
 #menu {
     display: none;
 }
-#search{
+
+#search {
     display: none;
 }
 
 header label {
     color: white;
     font-size: 35px;
+    display: none;
 }
 
 .logo {
@@ -484,7 +491,11 @@ footer {
 @media(min-width:768px) and (max-width:1024px) {
     .catecoric-container {
         width: 100%;
-        
+
+    }
+
+    header label {
+        display: flex;
     }
 
     header {
@@ -532,7 +543,9 @@ footer {
     .catecoric-container {
         width: 100%;
     }
-
+header label{
+    display: flex;
+}
     header {
         width: 100%;
         position: relative;
@@ -599,7 +612,7 @@ footer {
 @media(max-width:552px) {
     .catecoric-container {
         width: 100%;
-        
+
     }
 
     header {
@@ -607,6 +620,9 @@ footer {
         position: relative;
         justify-content: space-between;
         border-radius: 0;
+    }
+    header label{
+        display: flex;
     }
 
     .menu {
@@ -648,7 +664,7 @@ footer {
 
     .title {
         font-size: 20px;
-        padding:0 15px;
+        padding: 0 15px;
     }
 
     .catecoric-title {
@@ -669,7 +685,7 @@ footer {
         gap: 5px;
     }
 
-    .catecoric-box{
+    .catecoric-box {
         padding: 10px;
     }
 
@@ -687,26 +703,26 @@ footer {
     }
 
     .footer-info {
-        width:100%;
+        width: 100%;
     }
 
-    .footer-img{
-        display:none;
+    .footer-img {
+        display: none;
     }
 
     .search-box-desktop {
         width: 100%;
         position: absolute;
-        left:0;
-        top:70%;
+        left: 0;
+        top: 70%;
         opacity: 0;
         transition: .4s;
-        z-index:0;
-    } 
+        z-index: 0;
+    }
 
     #search:checked~.search-box-desktop {
-        top:100%;
+        top: 100%;
         opacity: 1;
-        z-index:999999;
+        z-index: 999999;
     }
 }
